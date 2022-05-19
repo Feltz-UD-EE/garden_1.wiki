@@ -5,14 +5,16 @@ Welcome to the garden_1 wiki!
 * Record other useful data, including temperature.
 
 # MVP
-* Hardware: A single Raspberry Pi, with multiple water sensors and solenoid vales, along with pumps for transferring water and maintaining pressure.  Power supplied by 12V gel cell battery.
+* Hardware: A single Raspberry Pi, with multiple water sensors and solenoid vales, along with a pump for pressurizing the drip irrigation lines.  Power supplied by 12V gel cell battery.
 * Software Stack: Ruby on Rails with Sqlite database, running headless, with a public page and secure login.
 * Communications: Relies on my local WiFi connection point.
-* Scope: Up to 8 zones, with each zone corresponding to 1 kind of plant (or multiple very similar plants, such as spinach and lettuce).
+* Scope: Up to 10 zones, with each zone corresponding to 1 kind of plant (or multiple very similar plants, such as spinach and lettuce).
 
 # Future Development
-* Multiple hardware sets, or multiplexing, to allow control of 16+ zones.
-* Additional sensor types such as sunlight and humidity.
+* Multiplexing to allow control of 16+ zones.
+* Multiple water sources.
+* Additional sensor types such as sunlight, temperature, humidity, and water level in rain barrels.
+* Water transfer from reserve rain barrel(s).
 * Automated SMS alerts for faults, empty rain barrels, etc.
 * Cloud database storage.
 
@@ -20,9 +22,9 @@ Welcome to the garden_1 wiki!
 * Sensors are activated every 15 minutes and current state is recorded.
 * Start irrigating a zone.
 * Stop irrigating a zone.
-* Transfer water from one barrel to another.
-* Change desired moisture level for a zone.
+* Change crop, description, and desired moisture level for a zone.
 * Review recordings.
+* Secure login, password change, etc (provided via OS gem).
 
 # Inspirations, Credit, and Resources
 
