@@ -12,10 +12,9 @@ Welcome to the garden_1 wiki!
 
 # Future Development
 * Multiplexing to allow control of 16+ zones.
-* Multiple water sources.
 * Additional sensor types such as sunlight, temperature, humidity, and water level in rain barrels.
 * Water transfer from reserve rain barrel(s).
-* Automated SMS alerts for faults, empty rain barrels, etc.
+* SMS alerts for faults, empty rain barrels, etc.
 
 # Use Cases
 
