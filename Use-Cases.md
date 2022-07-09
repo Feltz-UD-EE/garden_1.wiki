@@ -10,9 +10,7 @@
 
 **Valves**: 12VDC solenoid valves for actuating water flow into drip irrigation lines.
 
-**Operator**: The user of the system, with access rights for making configuration changes and reviewing past data.
-
-**Public**: Any member of the public with read-only access to status and summary data.
+**User**: The user of the system, who may or may not have access rights for making configuration changes and reviewing past data.
 
 Pumps and valves are referred to collectively as "actuators".
 
@@ -20,12 +18,11 @@ Sensors and actuators are controlled using the GPIO pinouts on the Raspberry Pi,
 
 # List of Use Cases
 
-1. Soil moisture level is read periodically
-1. Rain barrel level is read periodically
-1. Other sensor measurements are read periodically
-1. Start irrigating a zone
-1. Stop irrigating a zone
-1. Transfer water from one barrel to another
-1. Change desired moisture level for a zone
-1. View current status
-1. Review sensor recordings and actuator performance
+1. Look at overall status (any user)
+1. Look at details (logged in user)
+1. Login
+1. Logout
+1. Record current moisture levels
+1. Irrigate a zone
+1. CRUD a tank
+1. CRUD a zone
