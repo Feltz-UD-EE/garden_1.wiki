@@ -18,11 +18,11 @@ Sensors and actuators are controlled using the GPIO pinouts on the Raspberry Pi,
 
 # List of Use Cases
 
-1. (Look at overall status (any user))[https://github.com/Feltz-UD-EE/garden_1/wiki/Use-Case-1:-Look-at-overall-status-(any-user)]
-1. (Look at details (logged in user)[https://github.com/Feltz-UD-EE/garden_1/wiki/Use-Case-2:-Look-at-details-(logged-in-user)]
-1. (Login)[https://github.com/Feltz-UD-EE/garden_1/wiki/Use-Case-3:-Login]
-1. (Logout)[https://github.com/Feltz-UD-EE/garden_1/wiki/Use-Case-4:-Logout]
-1. (Record current moisture levels)[https://github.com/Feltz-UD-EE/garden_1/wiki/Use-Case-5:-Record-current-moisture-levels]
-1. (Irrigate a zone)[https://github.com/Feltz-UD-EE/garden_1/wiki/Use-Case-6:-Irrigate-a-zone]
-1. (CRUD a tank)[https://github.com/Feltz-UD-EE/garden_1/wiki/Use-Case-7:-CRUD-a-tank]
-1. (CRUD a zone)[https://github.com/Feltz-UD-EE/garden_1/wiki/Use-Case-8:-CRUD-a-zone]
+1. [Look at overall status (any user)](https://github.com/Feltz-UD-EE/garden_1/wiki/Use-Case-1:-Look-at-overall-status-(any-user))
+1. [Look at details (logged in user)](https://github.com/Feltz-UD-EE/garden_1/wiki/Use-Case-2:-Look-at-details-(logged-in-user))
+1. [Login](https://github.com/Feltz-UD-EE/garden_1/wiki/Use-Case-3:-Login)
+1. [Logout](https://github.com/Feltz-UD-EE/garden_1/wiki/Use-Case-4:-Logout)
+1. [Record current moisture levels](https://github.com/Feltz-UD-EE/garden_1/wiki/Use-Case-5:-Record-current-moisture-levels)
+1. [Irrigate a zone](https://github.com/Feltz-UD-EE/garden_1/wiki/Use-Case-6:-Irrigate-a-zone)
+1. [CRUD a tank](https://github.com/Feltz-UD-EE/garden_1/wiki/Use-Case-7:-CRUD-a-tank)
+1. [CRUD a zone](https://github.com/Feltz-UD-EE/garden_1/wiki/Use-Case-8:-CRUD-a-zone)
