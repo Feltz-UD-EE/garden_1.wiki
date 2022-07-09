@@ -16,4 +16,4 @@ The system uses the [No-IP](https://noip.com) service for free dynamic DNS, as i
 
 * [rodauth-rails](https://github.com/janko/rodauth-rails): authentication
 * [rpi-gpio](https://github.com/ClockVapor/rpi_gpio): hardware interface
-
+* [mcp3008pi](https://github.com/jrobertson/mcp3008pi)
