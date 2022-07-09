@@ -18,14 +18,16 @@ Welcome to the garden_1 wiki!
 * Automated SMS alerts for faults, empty rain barrels, etc.
 
 # Use Cases
-* Look at overall status (any user)
-* Look at details (logged in user)
-* Login
-* Logout
-* Record current moisture level
-* Irrigate a zone
-* CRUD a tank
-* CRUD a zone
+
+[Overview](https://github.com/Feltz-UD-EE/garden_1/wiki/Use-Cases)
+1. [Look at overall status (any user)](https://github.com/Feltz-UD-EE/garden_1/wiki/Use-Case-1:-Look-at-overall-status-(any-user))
+1. [Look at details (logged in user)](https://github.com/Feltz-UD-EE/garden_1/wiki/Use-Case-2:-Look-at-details-(logged-in-user))
+1. [Login](https://github.com/Feltz-UD-EE/garden_1/wiki/Use-Case-3:-Login)
+1. [Logout](https://github.com/Feltz-UD-EE/garden_1/wiki/Use-Case-4:-Logout)
+1. [Record current moisture levels](https://github.com/Feltz-UD-EE/garden_1/wiki/Use-Case-5:-Record-current-moisture-levels)
+1. [Irrigate a zone](https://github.com/Feltz-UD-EE/garden_1/wiki/Use-Case-6:-Irrigate-a-zone)
+1. [CRUD a tank](https://github.com/Feltz-UD-EE/garden_1/wiki/Use-Case-7:-CRUD-a-tank)
+1. [CRUD a zone](https://github.com/Feltz-UD-EE/garden_1/wiki/Use-Case-8:-CRUD-a-zone)
 
 # Inspirations, Credit, and Resources
 
