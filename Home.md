@@ -16,15 +16,16 @@ Welcome to the garden_1 wiki!
 * Additional sensor types such as sunlight, temperature, humidity, and water level in rain barrels.
 * Water transfer from reserve rain barrel(s).
 * Automated SMS alerts for faults, empty rain barrels, etc.
-* Cloud database storage.
 
 # Use Cases
-* Sensors are activated every 15 minutes and current state is recorded.
-* Start irrigating a zone.
-* Stop irrigating a zone.
-* Change crop, description, and desired moisture level for a zone.
-* Review recordings.
-* Secure login, password change, etc (provided via OS gem).
+* Look at overall status (any user)
+* Look at details (logged in user)
+* Login
+* Logout
+* Record current moisture level
+* Irrigate a zone
+* CRUD a tank
+* CRUD a zone
 
 # Inspirations, Credit, and Resources
 
