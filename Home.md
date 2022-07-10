@@ -18,7 +18,7 @@ Welcome to the garden_1 wiki!
 
 # Overview
 
-* [Hardware](https://github.com/Feltz-UD-EE/garden_1/wiki/Hardware)
+* [Hardware Stack](https://github.com/Feltz-UD-EE/garden_1/wiki/Hardware-Stack)
 * [Software Stack](https://github.com/Feltz-UD-EE/garden_1/wiki/Software-Stack)
 
 # Use Cases
