@@ -16,6 +16,11 @@ Welcome to the garden_1 wiki!
 * Water transfer from reserve rain barrel(s).
 * SMS alerts for faults, empty rain barrels, etc.
 
+# Overview
+
+* [Hardware](https://github.com/Feltz-UD-EE/garden_1/wiki/Hardware)
+* [Software Stack](https://github.com/Feltz-UD-EE/garden_1/wiki/Software-Stack)
+
 # Use Cases
 
 [Overview](https://github.com/Feltz-UD-EE/garden_1/wiki/Use-Cases)
