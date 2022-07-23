@@ -12,7 +12,7 @@ Welcome to the garden_1 wiki!
 # Future Development
 Pull requests are welcome.  The author has identified a number of improvements, including additional sensor types, backup water sources, and many UI improvements.
 
-See [Future Enhancements]((https://github.com/Feltz-UD-EE/garden_1/wiki/Future-Enhancements) for details.
+See [Future Enhancements](https://github.com/Feltz-UD-EE/garden_1/wiki/Future-Enhancements) for details.
 
 # Overview
 
