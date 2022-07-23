@@ -11,10 +11,9 @@ Welcome to the garden_1 wiki!
 * Scope: Up to 10 zones, with each zone corresponding to 1 kind of plant (or multiple very similar plants, such as spinach and lettuce).
 
 # Future Development
-* Multiplexing to allow control of 16+ zones.
-* Additional sensor types such as sunlight, temperature, humidity, and water level in rain barrels.
-* Water transfer from reserve rain barrel(s).
-* SMS alerts for faults, empty rain barrels, etc.
+Pull requests are welcome.  The author has identified a number of improvements, including additional sensor types, backup water sources, and many UI improvements.
+
+See [Future Enhancements]((https://github.com/Feltz-UD-EE/garden_1/wiki/Future-Enhancements) for details.
 
 # Overview
 
