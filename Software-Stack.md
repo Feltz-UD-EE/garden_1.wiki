@@ -15,5 +15,8 @@ The system uses the [No-IP](https://noip.com) service for free dynamic DNS, as i
 # Notable Ruby Gems
 
 * [rodauth-rails](https://github.com/janko/rodauth-rails): authentication
-* [rpi-gpio](https://github.com/ClockVapor/rpi_gpio): hardware interface
-* [mcp3008pi](https://github.com/jrobertson/mcp3008pi): control MCP 3008 multiplexing A/D converter
+
+# Python libraries
+
+* Rpi
+* Adafruit_MCP3008
