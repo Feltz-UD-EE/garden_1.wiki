@@ -33,3 +33,5 @@ See [Future Enhancements](https://github.com/Feltz-UD-EE/garden_1/wiki/Future-En
 
 # Inspirations, Credit, and Resources
 
+Thanks to Kousheek Chakraborty and Satya Schiavina for their post at [instructables.com/Raspberry-Pi-Powered-IOT-Garden](https://www.instructables.com/Raspberry-Pi-Powered-IOT-Garden/) which inspired me to start this project.
+
